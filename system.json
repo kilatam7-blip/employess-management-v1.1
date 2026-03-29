@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1001,
+        "imageUrl": "https://i.pravatar.cc/150?img=60",
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1002,
+        "imageUrl": "https://i.pravatar.cc/150?img=61",
+        "firstName": "Jane",
+        "lastName": "Doe",
+        "email": "jane.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1003,
+        "imageUrl": "https://i.pravatar.cc/150?img=62",
+        "firstName": "Bob",
+        "lastName": "Doe",
+        "email": "bob.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1004,
+        "imageUrl": "https://i.pravatar.cc/150?img=63",
+        "firstName": "Alice",
+        "lastName": "Doe",
+        "email": "alice.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1005,
+        "imageUrl": "https://i.pravatar.cc/150?img=64",
+        "firstName": "Charlie",
+        "lastName": "Doe",
+        "email": "charlie.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1006,
+        "imageUrl": "https://i.pravatar.cc/150?img=65",
+        "firstName": "David",
+        "lastName": "Doe",
+        "email": "david.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1007,
+        "imageUrl": "https://i.pravatar.cc/150?img=66",
+        "firstName": "Eve",
+        "lastName": "Doe",
+        "email": "eve.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1008,
+        "imageUrl": "https://i.pravatar.cc/150?img=67",
+        "firstName": "Frank",
+        "lastName": "Doe",
+        "email": "frank.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1009,
+        "imageUrl": "https://i.pravatar.cc/150?img=68",
+        "firstName": "Grace",
+        "lastName": "Doe",
+        "email": "grace.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    },
+    {
+        "id": 1010,
+        "imageUrl": "https://i.pravatar.cc/150?img=69",
+        "firstName": "Heidi",
+        "lastName": "Doe",
+        "email": "heidi.doe@gmail.com",
+        "contactNumber": "1234567890",
+        "age": 35,
+        "dob": "1990-01-01",
+        "salary": 50000,
+        "address": "123 Main St"
+    }
+]
